@@ -1,0 +1,30 @@
+.head{
+    text-align: center;
+    color:white;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+body{
+    background-image: url('download.jpg');
+    background-size:cover;
+    
+}
+.button{
+    text-align: center;
+}
+.button button{
+    background-color:beige;
+    color:black;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 20px;
+}
+.secheading{
+    text-align: center;
+    color:white;
+    font-style: italic;
+    font-size: 80px;
+    font-family:'Courier New', Courier, monospace;
+    padding: 20px;
+}
